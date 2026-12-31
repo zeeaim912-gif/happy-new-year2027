@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05060c">
+  <meta name="description" content="An immersive cinematic celebration welcoming 2027.">
+  <title>Welcome 2027 — A New Year Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="brand" href="#home"><span class="brand-mark">✦</span> AURELIA <small>NEW YEAR 2027</small></a>
+    <div class="nav-links"><a href="#moments">Moments</a><a href="#wishes">Wishes</a><a href="#finale">The Finale</a></div>
+    <button class="sound-toggle" id="soundToggle" aria-label="Toggle music"><span class="sound-dot"></span><span id="soundLabel">SOUND OFF</span></button>
+  </nav>
+
+  <main>
+    <section class="hero scene" id="home">
+      <div class="hero-vignette"></div>
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal">A MOMENT BECOMES A MEMORY</p>
+        <div class="countdown" id="countdown" aria-label="Countdown"><span>03</span><i>:</i><span>02</span><i>:</i><span>01</span></div>
+        <p class="hero-kicker reveal">THE WORLD TURNS. THE MAGIC BEGINS.</p>
+        <h1 class="hero-title" aria-label="Happy New Year 2027"><span class="title-line">HAPPY</span><span class="title-line gold-text">NEW YEAR</span><span class="year">20<span>27</span></span></h1>
+        <p class="hero-sub reveal">A new chapter. A thousand possibilities. One unforgettable night.</p>
+        <div class="hero-actions reveal"><a class="button button-gold" href="#moments">Explore the experience <span>↗</span></a><button class="text-button" id="replayIntro">↻ Replay intro</button></div>
+      </div>
+      <div class="hero-bottom"><span>31 DECEMBER 2026</span><span class="scroll-cue">SCROLL TO DISCOVER <b>↓</b></span><span>WORLDWIDE · 00:00</span></div>
+      <div class="hero-stamp">EST.<br><b>2027</b></div>
+    </section>
+
+    <section class="manifesto scene" id="manifesto">
+      <div class="section-index">01 / THE TURNING POINT</div>
+      <div class="manifesto-copy">
+        <p class="eyebrow reveal">LEAVE THE OLD. EMBRACE THE GOLD.</p>
+        <h2 class="display-heading reveal">The best is<br><em>yet to come.</em></h2>
+        <p class="manifesto-text reveal">Tonight, every light is a promise. Every heartbeat is a beginning. Step into a year made for bold dreams, beautiful surprises, and extraordinary stories.</p>
+      </div>
+      <div class="manifesto-art" aria-hidden="true"><div class="gold-disc"></div><div class="disc-ring"></div><div class="disc-caption">A BRIGHTER<br>HORIZON</div></div>
+      <div class="manifesto-foot"><span>MAKE IT COUNT</span><span>✦ ✦ ✦</span></div>
+    </section>
+
+    <section class="gallery scene" id="moments">
+      <div class="section-head"><div><div class="section-index">02 / THE MOMENTS</div><p class="eyebrow reveal">A GALLERY OF POSSIBILITY</p><h2 class="display-heading reveal">Collect the<br><em>extraordinary.</em></h2></div><p class="section-note reveal">A little wonder, a little sparkle —<br>and memories that stay long after midnight.</p></div>
+      <div class="gallery-grid">
+        <article class="gallery-card card-tall"><div class="gallery-image image-city"></div><div class="card-meta"><span>01 — THE CITY GLOWS</span><span>✦</span></div></article>
+        <article class="gallery-card card-wide"><div class="gallery-image image-gold"></div><div class="card-meta"><span>02 — A THOUSAND LIGHTS</span><span>✦</span></div></article>
+        <article class="gallery-card card-small"><div class="gallery-image image-night"></div><div class="card-meta"><span>03 — AFTER DARK</span><span>✦</span></div></article>
+      </div>
+      <div class="video-feature">
+        <iframe class="feature-video video-frame" id="featureVideo" title="Fireworks celebration video" src="about:blank" data-video="https://www.youtube-nocookie.com/embed/Hrc1WrC8ihE?autoplay=1&mute=1&loop=1&playlist=Hrc1WrC8ihE" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        <div class="video-overlay"><span class="eyebrow">THE NIGHT IN MOTION</span><h3>Make room<br>for <em>wonder.</em></h3><span class="video-hint">CINEMATIC FIREWORKS SHOWCASE · PRESS PLAY</span></div>
+        <button class="video-play" id="videoPlay" aria-label="Play or pause showcase video">▶</button>
+      </div>
+      <p class="media-note">Your memories belong here. Replace the sample artwork and video with your own photos and footage.</p>
+    </section>
+
+    <section class="wishes scene" id="wishes">
+      <div class="section-index">03 / WORDS FOR THE YEAR</div>
+      <div class="wishes-top"><p class="eyebrow reveal">A TOAST TO WHAT'S NEXT</p><h2 class="display-heading reveal">Four wishes.<br><em>Infinite futures.</em></h2></div>
+      <div class="wish-list">
+        <article class="wish reveal"><span class="wish-no">01</span><h3>New Year,<br><em>New Dreams.</em></h3><span class="wish-symbol">✧</span></article>
+        <article class="wish reveal"><span class="wish-no">02</span><h3>New Beginnings,<br><em>New Opportunities.</em></h3><span class="wish-symbol">✦</span></article>
+        <article class="wish reveal"><span class="wish-no">03</span><h3>May Your Dreams<br><em>Come True.</em></h3><span class="wish-symbol">✧</span></article>
+        <article class="wish reveal"><span class="wish-no">04</span><h3>Happiness, Success<br><em>& Prosperity.</em></h3><span class="wish-symbol">✦</span></article>
+      </div>
+    </section>
+
+    <section class="finale scene" id="finale">
+      <div class="finale-glow"></div>
+      <div class="section-index">04 / THE NEXT CHAPTER</div>
+      <p class="eyebrow reveal">THE COUNTDOWN WAS ONLY THE BEGINNING</p>
+      <h2 class="final-title reveal">WELCOME<br><span>2027</span></h2>
+      <p class="final-message reveal">May the year ahead be filled with light,<br>love, courage and moments worth remembering.</p>
+      <div class="final-actions reveal"><button class="button button-gold" id="shareButton">Share the celebration <span>↗</span></button><button class="text-button" id="fireworksButton">✦ Launch fireworks</button></div>
+      <div class="final-signoff">HERE'S TO EVERYTHING THAT'S POSSIBLE.</div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">✦</span> AURELIA <small>NEW YEAR 2027</small></a><span>MADE FOR A MOMENT THAT MATTERS</span><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <div class="music-player" id="musicPlayer">
+    <audio id="bgMusic" loop preload="none">
+      <!-- Add your own MP3 as assets/music/your-song.mp3 to activate the soundtrack. -->
+      <source src="assets/music/your-song.mp3" type="audio/mpeg">
+    </audio>
+    <button id="musicPlay" class="music-play" aria-label="Play music">▶</button>
+    <div class="music-info"><span class="music-label">THE MIDNIGHT EDIT</span><span class="music-sub">YOUR NEW YEAR SOUNDTRACK</span></div>
+    <div class="equalizer" id="equalizer"><i></i><i></i><i></i><i></i><i></i></div>
+    <input id="volume" type="range" min="0" max="1" step=".01" value=".55" aria-label="Music volume">
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
